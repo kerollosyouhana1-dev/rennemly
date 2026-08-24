@@ -1,0 +1,64 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #f5f5f5;
+color: #222;
+}
+
+header {
+background: #6a1b9a;
+color: white;
+text-align: center;
+padding: 25px 15px;
+}
+
+header h1 {
+font-size: 32px;
+margin-bottom: 8px;
+}
+
+header p {
+font-size: 17px;
+}
+
+main {
+max-width: 600px;
+margin: auto;
+padding: 20px;
+}
+
+.search input {
+width: 100%;
+padding: 15px;
+border: none;
+border-radius: 12px;
+font-size: 16px;
+outline: none;
+box-shadow: 0 2px 8px #ddd;
+}
+
+#songsList {
+margin-top: 20px;
+}
+
+.song {
+background: white;
+padding: 18px;
+margin-bottom: 12px;
+border-radius: 14px;
+box-shadow: 0 2px 8px #ddd;
+}
+
+.song h2 {
+font-size: 20px;
+margin-bottom: 12px;
+}
+
+.song audio {
+width: 100%;
+}
